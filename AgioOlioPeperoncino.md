@@ -7,4 +7,4 @@ Il mio piatto preferito al ristorante
 * Aglio
 * Olio 
 * Peperoncino
-* ingrediente segreto
+* ingrediente segreto (prezzemolo!!)
